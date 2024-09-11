@@ -11,5 +11,7 @@ Copyrigt by Sertik 2024
 - detailed user's guide
 - full readiness for mass production
 
+![](https://habrastorage.org/webt/mc/9n/kv/mc9nkv56e5k0usiiw0wf_3z3ftq.jpeg)
+
 learn more at https://habr.com/ru/articles/841258/
 mikrovoice@bk.ru
